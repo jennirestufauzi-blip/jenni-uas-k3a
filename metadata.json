@@ -1,0 +1,6 @@
+{
+  "name": "KaryaPulse HRM",
+  "description": "Aplikasi Human Resource Management (HRM) dengan Panel Backoffice Manajemen dan Mobile PWA Karyawan berfitur Check-in/Check-out foto selfie, pengajuan cuti, jadwal kerja, serta payroll harian Rp 100.000/hari tersinkron real-time.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
